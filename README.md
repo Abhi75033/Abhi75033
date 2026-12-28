@@ -4,7 +4,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/abhishekkumar-webdev) · [GitHub](https://github.com/Abhi75033)
 
-![A developer coding](https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif)
+![A boy coding at a desk](./coding-scene.svg)
 
 ---
 
