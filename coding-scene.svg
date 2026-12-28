@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" role="img" aria-label="Animated developer coding">
+  <style>.blink{animation:blink 1s steps(2,start) infinite}.code{animation:glow 2s ease-in-out infinite alternate}.hand{transform-origin:552px 179px;animation:type .55s ease-in-out infinite alternate}.spark{animation:float 3s ease-in-out infinite alternate}@keyframes blink{to{opacity:.15}}@keyframes glow{to{opacity:.45}}@keyframes type{to{transform:translateY(3px)}}@keyframes float{to{transform:translateY(-8px)}}</style>
+  <rect width="700" height="260" rx="22" fill="#0d1729"/>
+  <circle cx="568" cy="124" r="102" fill="#142743"/>
+  <circle cx="630" cy="48" r="5" fill="#8b7cff" class="spark"/>
+  <circle cx="378" cy="45" r="3" fill="#51d9e6" class="spark"/>
+  <path d="M350 198H676" stroke="#32516b" stroke-width="2"/>
+  <text x="38" y="65" fill="#54d8e5" font-family="monospace" font-size="13" letter-spacing="3">BUILD / LEARN / ITERATE</text>
+  <text x="38" y="108" fill="#f4f8ff" font-family="Arial,sans-serif" font-size="31" font-weight="700">Turning ideas</text>
+  <text x="38" y="145" fill="#f4f8ff" font-family="Arial,sans-serif" font-size="31" font-weight="700">into software</text>
+  <path d="M40 166H114" stroke="#8b7cff" stroke-width="4" stroke-linecap="round"/>
+  <text x="38" y="195" fill="#a7b9cd" font-family="monospace" font-size="13">MERN  •  APIs  •  AI</text>
+  <rect x="377" y="66" width="153" height="105" rx="9" fill="#243b55"/>
+  <rect x="383" y="72" width="141" height="91" rx="5" fill="#081221"/>
+  <circle cx="394" cy="82" r="2" fill="#ff8b91"/><circle cx="402" cy="82" r="2" fill="#ffd572"/><circle cx="410" cy="82" r="2" fill="#54d8e5"/>
+  <path d="M398 99h22m8 0h33m-55 11h44m8 0h29m-81 11h18m8 0h48m-74 11h34m8 0h25m-67 11h55" stroke="#50c8d8" stroke-width="3" stroke-linecap="round" class="code"/>
+  <rect x="465" y="140" width="3" height="8" fill="#b8fff7" class="blink"/>
+  <path d="M444 171v20m-25 1h53" stroke="#506d85" stroke-width="6" stroke-linecap="round"/>
+  <rect x="360" y="201" width="322" height="7" rx="3" fill="#70d2df"/>
+  <path d="M382 208v27m279-27v27" stroke="#36546d" stroke-width="5" stroke-linecap="round"/>
+  <path d="M430 195h91l13 6H418z" fill="#7b91aa"/>
+  <path d="M371 184h20v13h-20z" fill="#ffbf75"/><path d="M391 188q8 0 7 5t-7 4" fill="none" stroke="#ffbf75" stroke-width="3"/>
+  <path d="M601 133q31 4 39 29l18 39h-91l-8-35q-3-20 16-29z" fill="#586ed1"/>
+  <path d="M585 122v19q11 10 23 0v-22" fill="#dca47d"/>
+  <circle cx="596" cy="95" r="30" fill="#e8b28e"/>
+  <path d="M566 96q-4-32 25-37 25-5 37 17-7-5-16-3-6 11-26 10-6 14-20 13z" fill="#1d263b"/>
+  <path d="M572 92q0-21 20-25m-20 25v14" fill="none" stroke="#64dce5" stroke-width="5" stroke-linecap="round"/>
+  <rect x="565" y="92" width="11" height="20" rx="5" fill="#64dce5"/>
+  <path d="M568 148q-15 11-18 29l-18 13-30-2" fill="none" stroke="#586ed1" stroke-width="21" stroke-linecap="round"/>
+  <path d="M532 190l-23-1" fill="none" stroke="#e8b28e" stroke-width="11" stroke-linecap="round" class="hand"/>
+  <path d="M595 144q23 7 28 25" fill="none" stroke="#8ca0f1" stroke-width="3" stroke-linecap="round"/>
+  <text x="478" y="155" fill="#e5fcff" font-family="monospace" font-size="11" class="blink">Hi!</text>
+  <text x="626" y="57" font-size="22" class="spark">👋</text>
+</svg>
